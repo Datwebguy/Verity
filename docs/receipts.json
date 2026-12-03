@@ -9,6 +9,195 @@
     "grade_return_pct": null,
     "grade_timestamp": null,
     "grade_window_hours": 24.0,
+    "id": "20261203T113145Z-BTC",
+    "invalidation": "No directional call; re-evaluate on the next receipt.",
+    "invalidation_price": null,
+    "practice_action": "watch",
+    "raw_evidence": {
+      "analyze_token": {
+        "reason": "RYO_MCP_KEY is not set",
+        "status": "unavailable",
+        "unavailable": true
+      },
+      "deep_analysis": {
+        "reason": "RYO_MCP_KEY is not set",
+        "status": "unavailable",
+        "unavailable": true
+      },
+      "market_overview": {
+        "reason": "RYO_MCP_KEY is not set",
+        "status": "unavailable",
+        "unavailable": true
+      },
+      "monitor_market_sentiment_shift": {
+        "reason": "RYO_MCP_KEY is not set",
+        "status": "unavailable",
+        "unavailable": true
+      }
+    },
+    "receipt_hash": "c1555f1e0fb13b6e7b5a26209f6700b3f89a132daaec0c33353e8b0f73412358",
+    "symbol": "BTC",
+    "thesis": "Evidence is thin, mixed or incomplete (score +0); practice watch.",
+    "timestamp": "2026-12-03T11:31:45+00:00",
+    "tools": [
+      {
+        "detail": "RYO_MCP_KEY is not set",
+        "name": "analyze_token",
+        "status": "unavailable"
+      },
+      {
+        "detail": "RYO_MCP_KEY is not set",
+        "name": "deep_analysis",
+        "status": "unavailable"
+      },
+      {
+        "detail": "RYO_MCP_KEY is not set",
+        "name": "market_overview",
+        "status": "unavailable"
+      },
+      {
+        "detail": "RYO_MCP_KEY is not set",
+        "name": "monitor_market_sentiment_shift",
+        "status": "unavailable"
+      }
+    ]
+  },
+  {
+    "confidence": 0.2,
+    "entry_price": null,
+    "evidence_summary": "No parseable signals in tool output. Price not found in tool output, so no entry price is recorded.",
+    "grade": "pending",
+    "grade_note": null,
+    "grade_price": null,
+    "grade_return_pct": null,
+    "grade_timestamp": null,
+    "grade_window_hours": 24.0,
+    "id": "20261203T113145Z-ETH",
+    "invalidation": "No directional call; re-evaluate on the next receipt.",
+    "invalidation_price": null,
+    "practice_action": "watch",
+    "raw_evidence": {
+      "analyze_token": {
+        "reason": "RYO_MCP_KEY is not set",
+        "status": "unavailable",
+        "unavailable": true
+      },
+      "deep_analysis": {
+        "reason": "RYO_MCP_KEY is not set",
+        "status": "unavailable",
+        "unavailable": true
+      },
+      "market_overview": {
+        "reason": "RYO_MCP_KEY is not set",
+        "status": "unavailable",
+        "unavailable": true
+      },
+      "monitor_market_sentiment_shift": {
+        "reason": "RYO_MCP_KEY is not set",
+        "status": "unavailable",
+        "unavailable": true
+      }
+    },
+    "receipt_hash": "14b09ce43d15fe5b170e6fda36e668f40c399887bf89d3fe440ff6c94c1fa57c",
+    "symbol": "ETH",
+    "thesis": "Evidence is thin, mixed or incomplete (score +0); practice watch.",
+    "timestamp": "2026-12-03T11:31:45+00:00",
+    "tools": [
+      {
+        "detail": "RYO_MCP_KEY is not set",
+        "name": "analyze_token",
+        "status": "unavailable"
+      },
+      {
+        "detail": "RYO_MCP_KEY is not set",
+        "name": "deep_analysis",
+        "status": "unavailable"
+      },
+      {
+        "detail": "RYO_MCP_KEY is not set",
+        "name": "market_overview",
+        "status": "unavailable"
+      },
+      {
+        "detail": "RYO_MCP_KEY is not set",
+        "name": "monitor_market_sentiment_shift",
+        "status": "unavailable"
+      }
+    ]
+  },
+  {
+    "confidence": 0.2,
+    "entry_price": null,
+    "evidence_summary": "No parseable signals in tool output. Price not found in tool output, so no entry price is recorded.",
+    "grade": "pending",
+    "grade_note": null,
+    "grade_price": null,
+    "grade_return_pct": null,
+    "grade_timestamp": null,
+    "grade_window_hours": 24.0,
+    "id": "20261203T113145Z-SOL",
+    "invalidation": "No directional call; re-evaluate on the next receipt.",
+    "invalidation_price": null,
+    "practice_action": "watch",
+    "raw_evidence": {
+      "analyze_token": {
+        "reason": "RYO_MCP_KEY is not set",
+        "status": "unavailable",
+        "unavailable": true
+      },
+      "deep_analysis": {
+        "reason": "RYO_MCP_KEY is not set",
+        "status": "unavailable",
+        "unavailable": true
+      },
+      "market_overview": {
+        "reason": "RYO_MCP_KEY is not set",
+        "status": "unavailable",
+        "unavailable": true
+      },
+      "monitor_market_sentiment_shift": {
+        "reason": "RYO_MCP_KEY is not set",
+        "status": "unavailable",
+        "unavailable": true
+      }
+    },
+    "receipt_hash": "da8d90c3f1040a58dfa669bee0a61bef25353c23c6971b8075d445540869ef2a",
+    "symbol": "SOL",
+    "thesis": "Evidence is thin, mixed or incomplete (score +0); practice watch.",
+    "timestamp": "2026-12-03T11:31:45+00:00",
+    "tools": [
+      {
+        "detail": "RYO_MCP_KEY is not set",
+        "name": "analyze_token",
+        "status": "unavailable"
+      },
+      {
+        "detail": "RYO_MCP_KEY is not set",
+        "name": "deep_analysis",
+        "status": "unavailable"
+      },
+      {
+        "detail": "RYO_MCP_KEY is not set",
+        "name": "market_overview",
+        "status": "unavailable"
+      },
+      {
+        "detail": "RYO_MCP_KEY is not set",
+        "name": "monitor_market_sentiment_shift",
+        "status": "unavailable"
+      }
+    ]
+  },
+  {
+    "confidence": 0.2,
+    "entry_price": null,
+    "evidence_summary": "No parseable signals in tool output. Price not found in tool output, so no entry price is recorded.",
+    "grade": "pending",
+    "grade_note": "cannot grade: no entry price was recorded",
+    "grade_price": null,
+    "grade_return_pct": null,
+    "grade_timestamp": null,
+    "grade_window_hours": 24.0,
     "id": "20261202T085959Z-BTC",
     "invalidation": "No directional call; re-evaluate on the next receipt.",
     "invalidation_price": null,
@@ -67,7 +256,7 @@
     "entry_price": null,
     "evidence_summary": "No parseable signals in tool output. Price not found in tool output, so no entry price is recorded.",
     "grade": "pending",
-    "grade_note": null,
+    "grade_note": "cannot grade: no entry price was recorded",
     "grade_price": null,
     "grade_return_pct": null,
     "grade_timestamp": null,
@@ -130,7 +319,7 @@
     "entry_price": null,
     "evidence_summary": "No parseable signals in tool output. Price not found in tool output, so no entry price is recorded.",
     "grade": "pending",
-    "grade_note": null,
+    "grade_note": "cannot grade: no entry price was recorded",
     "grade_price": null,
     "grade_return_pct": null,
     "grade_timestamp": null,
@@ -193,7 +382,7 @@
     "entry_price": null,
     "evidence_summary": "No parseable signals in tool output. Price not found in tool output, so no entry price is recorded.",
     "grade": "pending",
-    "grade_note": null,
+    "grade_note": "cannot grade: no entry price was recorded",
     "grade_price": null,
     "grade_return_pct": null,
     "grade_timestamp": null,
@@ -256,7 +445,7 @@
     "entry_price": null,
     "evidence_summary": "No parseable signals in tool output. Price not found in tool output, so no entry price is recorded.",
     "grade": "pending",
-    "grade_note": null,
+    "grade_note": "cannot grade: no entry price was recorded",
     "grade_price": null,
     "grade_return_pct": null,
     "grade_timestamp": null,
@@ -319,7 +508,7 @@
     "entry_price": null,
     "evidence_summary": "No parseable signals in tool output. Price not found in tool output, so no entry price is recorded.",
     "grade": "pending",
-    "grade_note": null,
+    "grade_note": "cannot grade: no entry price was recorded",
     "grade_price": null,
     "grade_return_pct": null,
     "grade_timestamp": null,
